@@ -347,12 +347,12 @@
 <details>
 <summary>2. Put the recorder on your Mac</summary>
 <p>The recorder lives in the <a href="https://github.com/bodco/live-tips">Pacenote repository</a> (the app installs its own copy, this is for the skill). Download the repository, then ask Claude in a task with the <code>work</code> folder:</p>
-<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>copy the recorder folder from ~/work/live-tips to ~/work/Tools/live-transcriber</span></span></code></pre>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>copy the recorder folder from ~/code/Bodco/Pacenote/app to ~/code/Tools/live-transcriber</span></span></code></pre>
 </details>
 <details>
 <summary>3. Run the installer</summary>
 <p>This one you run yourself in Terminal, because macOS gives sound permissions only to the person at the Mac:</p>
-<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>bash ~/work/Tools/live-transcriber/install.sh</span></span></code></pre>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>bash ~/code/Tools/live-transcriber/install.sh</span></span></code></pre>
 <p>It builds a small audio program, installs the speech model (about 1.6 GB) and then tests your sound.</p>
 </details>
 <details>
@@ -372,20 +372,20 @@
 <details>
 <summary>5. Optional extras</summary>
 <p>Who is speaking (a local voice model, about 30 MB):</p>
-<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>bash ~/work/Tools/live-transcriber/bin/install-voices.sh</span></span></code></pre>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>bash ~/code/Tools/live-transcriber/bin/install-voices.sh</span></span></code></pre>
 <p>Local search by meaning: install <a href="https://ollama.com">Ollama</a>, then index each project once before its calls (later runs only add changed files):</p>
 <pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>ollama pull bge-m3</span></span>
-<span class="line"><span>~/work/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"</span></span></code></pre>
+<span class="line"><span>~/code/Tools/live-transcriber/bin/lt index "$HOME/work/Orbit"</span></span></code></pre>
 </details>
 <details>
 <summary>6. Check it</summary>
 <p>Ask Claude:</p>
-<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>check ~/work/Tools/live-transcriber/logs/install.log and tell me if the install is OK</span></span></code></pre>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>check ~/code/Tools/live-transcriber/logs/install.log and tell me if the install is OK</span></span></code></pre>
 <p><strong>Done when</strong> the log ends with <code>install OK</code> and both the <code>mic</code> and <code>sys</code> peaks are above zero. If <code>sys</code> is zero, most likely nothing was playing during the test. Play a video and ask Claude to run the system audio check from <code>docs/en/17-live-tips.md</code>.</p>
 </details>
 <details>
 <summary>7. Try the tips window</summary>
-<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>python3 ~/work/Tools/live-transcriber/bin/demo_prompter.py</span></span></code></pre>
+<pre class="astro-code astro-code-themes github-light github-dark-dimmed" style="background-color:#fff;--shiki-dark-bg:#22272e;color:#24292e;--shiki-dark:#adbac7; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>python3 ~/code/Tools/live-transcriber/bin/demo_prompter.py</span></span></code></pre>
 <p>A scripted call of about 2 minutes plays in the real window: a speech, tips, a question marker, a “Who is speaking?” card, a microphone warning. Press 🆘 and ⏸ to see what they do. To check stealth, start a meeting in Google Meet, share your entire screen and look at what Meet shows you are presenting. <strong>Done when</strong> the window is not in that picture.</p>
 </details>
 <details>
